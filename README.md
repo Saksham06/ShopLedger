@@ -16,10 +16,10 @@ Open <http://localhost:3000>. Set the `PORT` environment variable to use another
 Run the tests with Node’s built-in test runner:
 
 ```sh
-node --test
+npm test
 ```
 
-The `npm test` script is currently a placeholder and does not run the test suite.
+`npm test` runs `node --test`. The tests cover inventory, invoices, orders and customer ledger calculations.
 
 ## Features
 
