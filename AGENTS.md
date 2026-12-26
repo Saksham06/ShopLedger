@@ -18,7 +18,7 @@ ShopLedger is a small Node.js/Express point-of-sale app with inventory, order pr
 
 - Install dependencies with `npm install` when needed.
 - Start the app with `npm start`; the default port is 3000 and can be overridden with `PORT`.
-- `npm test` is currently a placeholder that exits with an error; there is no configured test suite.
+- Run `npm test` from the repository root. It calls `node --test` to discover the tests in `test/`.
 
 ## Implementation notes
 
